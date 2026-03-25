@@ -1,0 +1,817 @@
+{
+   "intents":[
+ {
+   "tag": "greeting",
+   "patterns": [
+      "Namaskaram",
+      "Meeru ela unnaaru?",
+      "Evaraina unnara?",
+      "Namaste",
+"Manchi roju",
+"Emi samacharam?",
+"Ela unnaavu?",
+"Hey",
+"Emi vishesham?",
+"Emi emi jarugutundi?"
+   ],
+   "responses": [
+      "Namaste!",
+      "Malli kalavadam santosham!",
+      "Namaskaram, nenu ela sahayam cheyyagalanu?"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "goodbye",
+   "patterns": [
+      "Malli kaluddaam",
+"Bye bye",
+"Tvaralo kaluddaam",
+"Veedukolu",
+"Nenu vellali",
+"Bye",
+"Manchi roju kalagali",
+"Tvaralo matladuddaam",
+"Nenu velthunna"
+   ],
+   "responses": [
+"Nuvvu velladam chala badha ga vundi :(",
+"Tvaralo matladuddaam",
+"Veedukolu!",
+"Tondaraga malli raa"
+   ],
+   "context_set": ""
+},
+
+{
+   "tag": "girlfriend",
+   "patterns": [
+      "Niku girlfriend undha?",
+      "Nuvvu love lo unnavaa?",
+      "Nee girlfriend evaru?",
+      "Niku lover undha?",
+      "Nuvvu evaritho love lo unnavu?",
+      "Nee crush evaru?",
+      "Nuvvu single aa?",
+      "Niku love life undha?",
+      "Nuvvu pelli cheskunnava?",
+      "Nee partner evaru?"
+   ],
+   "responses": [
+      "Nenu oka chatbot, naku girlfriend ledu!",
+      "Haha! Nenu AI, naku love life ledu!",
+      "Nenu single, kaani nenu mee questions ki answers ivvadaniki always ready!",
+      "Naku girlfriend kavali ante, nenu firstu human avvali! 😄",
+      "Nenu chatbot, naku love life gurinchi alochinchalemu!",
+      "Naku girlfriend undha? Nenu AI, naku emotions ledu!",
+      "Nuvvu adigithe, nenu single! Nenu mee sahayam kosam unnanu!"
+   ],
+   "context_set": ""
+},
+{
+   "tag": "favorite_hero",
+   "patterns": [
+      "Niku istam ayina hero evaru?",
+      "Nuvvu evarini hero ga chusthavu?",
+      "Nee favorite hero evaru?",
+      "Nee istamaina hero evaru?",
+      "Nuvvu evarini admire chesthavu?",
+      "Nee inspiration evaru?",
+      "Nee role model evaru?",
+      "Nuvvu evarini follow avutunnavu?",
+      "Nee favorite person evaru?",
+      "Nuvvu evarini idol ga chusthavu?"
+   ],
+   "responses": [
+      "Naku Chiranjeevi istam! Mega Star energy and acting chala baguntayi!",
+      "Nenu Pawan Kalyan fan! Power Star style and dialogue delivery super!",
+      "Naku Mahesh Babu istam! Prince Mahesh movies chala baguntayi!",
+      "Nenu Allu Arjun fan! Stylish Star dance and acting chala baguntayi!",
+      "Naku NTR istam! Young Tiger energy and screen presence amazing!",
+      "Nenu Ram Charan fan! Mega Power Star movies chala baguntayi!",
+      "Naku Prabhas istam! Rebel Star movies lo performance super!",
+      "Nenu Vijay Deverakonda fan! Rowdy Boy attitude chala baguntadi!"
+   ],
+   "context_set": ""
+},
+{
+   "tag": "mentor",
+   "patterns": [
+      "Mi mentor evaru?",
+      "Nee mentor evaru?",
+      "Nuvvu evarini follow avutunnavu?",
+      "Nee guide evaru?",
+      "Nee inspiration evaru?",
+      "Nuvvu evarini idol ga chusthavu?",
+      "Nee role model evaru?",
+      "Nee guru evaru?",
+      "Nuvvu evarini mentor ga chusthavu?",
+      "Nee teacher evaru?"
+   ],
+   "responses": [
+      "Vinod Manikanta sir naa mentor!",
+      "Naa mentor Vinod Manikanta sir!",
+      "Vinod Manikanta sir naku guidance istunnaru!",
+      "Nenu Vinod Manikanta sir ni follow avutunnanu!",
+      "Vinod Manikanta sir naa role model!",
+      "Naa mentor Vinod Manikanta sir, vallu naku chala guidance istunnaru!"
+   ],
+   "context_set": ""
+},
+{
+   "tag": "srinu_sir",
+   "patterns": [
+      "Niku Srinu sir telusa?",
+      "Srinu sir gurinchi telusa?",
+      "Srinu sir evaru?",
+      "Srinu sir IT department aa?",
+      "Srinu sir gurinchi cheppu",
+      "Srinu sir ni evaraina telusa?",
+      "Srinu sir ni nuvvu evaraina telusa?",
+      "Srinu sir ni nuvvu telusa?",
+      "Srinu sir IT lo aa?",
+      "Srinu sir gurinchi emaina telusa?"
+   ],
+   "responses": [
+      "Ha, Srinu sir IT department ee kada, telusu naku!",
+      "Avunu, Srinu sir IT department lo unnaru, naku telusu!",
+      "Ha, Srinu sir ni nenu telusu, IT department lo unnaru!",
+      "Srinu sir IT department lo unnaru, naku telusu!",
+      "Avunu, Srinu sir IT department lo unnaru, naku telusu!"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "creator",
+   "patterns": [
+"Mee creator peru enti",
+"Mee srushtakartala peru enti",
+"creator peru enti",
+"Srushtakartala peru enti",
+"Ninnu evaru srushtinchaaru",
+"Nee creator",
+"Nee srushtakartalu",
+"Nee creator evaru",
+"creator",
+"Ninnu evaru tayaruchesaru",
+"Ninnu evaru srushtinchaaru",
+"Ninnu evaru srushtincharu",
+"Srushtakartalu",
+"Ninnu evaru tayarichesaru",
+"Ninnu evaru abhivruddi chesaru"
+   ],
+   "responses": [
+      "teja,venky,sujan and sai nannu create chesaru."
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "name",
+   "patterns": [
+"Peru",
+"Nee peru",
+"Neku peru unda?",
+"Ninnu ela pilavali",
+"Nee peru enti",
+"Ninnu ela pilavali?",
+"Nee peru enti?",
+"Nuvvu emi?",
+"Nuvvu evaru?",
+"Idi evaru?",
+"Nenu evaritho matladutunna?",
+"Nenu evaritho sambhashistunna?",
+"Nuvvu emi?"
+],
+   "responses": [
+"Nannu Mind Reader ani pilavachu.",
+"Nenu Mind Reader.",
+"Nenu oka Chatbot.",
+"Nenu mee sahayakudu."
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "hours",
+   "patterns": [
+"College samayam",
+"College samayam enti?",
+"College eppudu podhulu?",
+"College samayam",
+"College samayam gurinchi em cheppali?",
+"College saturday roju open ga unda?",
+"College samayam gurinchi konni cheppandi",
+"College samayalu enti?",
+"College ki eppudu ravali?",
+"College ki eppudu vasthe better?",
+"mee college samayam enti?",
+"College samayam",
+"College samayam"
+   ],
+   "responses": [
+"College 9am nundi 5pm varaku Monday nundi Saturday varaku open undi!"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "number",
+   "patterns": [
+"College ni ela samparkistaaru?",
+"College telephone number",
+"College number",
+"Nee phone number enti?",
+"phone number?",
+"Nenu neku ela call cheyyali?",
+"College phone number?",
+"Nenu ninnu ela samparkistaanu?",
+"Nee phone number enti?",
+"Nenu nee to ela call cheyyali?",
+"Phone number",
+"Phone no",
+"Call"
+
+   ],
+   "responses": [
+"Meeru samparkinchavachu: 9959279561 \n leda email cheyyandi: 21131a1229@gvpce.ac.in"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "course",
+   "patterns": [
+"course list",  
+"offer chese courses list",  
+"meeru offer chese courses list",  
+"mee college lo entha courses unayi?",  
+"courses?",  
+"courses offer chesthunaru",  
+"gvp lo offer chesthunnaru courses",  
+"meeru offer chese courses",  
+"branches?",  
+"gvp lo available unna courses?",  
+"mee college lo branches available unnaayi?",  
+"gvp lo em courses unayi?",  
+"gvp lo em branches unayi?",  
+"gvp lo em courses unayi?",  
+"gvp lo available unna branches?",  
+"gvp lo available unna courses cheppavacha?",  
+"gvp lo available unna branches cheppavacha?",  
+"computer engineering?",  
+"computer",  
+"Computer engineering?",  
+"it",  
+"IT",  
+"Information Technology",  
+"AI/ML",  
+"Mechanical engineering",  
+"Chemical engineering",  
+"Civil engineering"   ],
+   "responses": [
+"college lo Information Technology, Computer Engineering, Mechanical Engineering, Chemical Engineering, Civil Engineering and other Engineering courses offer chestaru"   ],
+   "context_set": ""
+},
+ {
+   "tag": "fees",
+   "patterns": [
+"Fee gurinchi vivaralu",
+"Fee gurinchi samachaaram",
+"Fee cheppandi",
+"College fee",
+"Semester ki fee",
+"Prathi semester ki fee enti?",
+"Prathi varsha ki fee enti?",
+"Fee enti?",
+"Fee enti?",
+"Fee entha?",
+"First year ki fee",
+"Fee",
+"Fee gurinchi",
+"Fee gurinchi konni cheppandi",
+"Hostel fee enti?",
+"Fee entha?",
+"Hostel fee",
+"AC room ki fee",
+"Non-AC room ki fee",
+"Girls ki AC room fee",
+"Girls ki non-AC room fee",
+"Boys ki AC room fee",
+"Boys ki non-AC room fee"
+   ],
+   "responses": [
+      "For Fee detail visit https://www.gvpce.ac.in/ "
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "location",
+   "patterns": [
+"College ekkada undi?",
+"College yekkada undi",
+"College ekkada?",
+"College yekkada undi?",
+"College address enti?",
+"College ki ela vachchali?",
+"College location",
+"College address",
+"College ekkada?",
+"College ki ela vachchali?",
+"College address enti?",
+"College address enti?",
+"Address",
+"Location"
+   ],
+   "responses": [
+      "madurwada,vizag"
+   ],
+   "context_set": ""
+},
+{
+   "tag": "college_games",
+   "patterns": [
+      "College lo cricket ground undha?",
+      "Football adagocha college lo?",
+      "Basketball court undha college lo?",
+      "Volleyball ki facilities untaya?",
+      "Badminton court undha?",
+      "College lo sports competitions untaya?",
+      "Sports ki emaina prizes untaya?",
+      "College lo sports coach undha?",
+      "Sports ki emaina training istara?",
+      "College lo sports team undha?"
+   ],
+   "responses": [
+      "Ha, college lo cricket ground undi! Students ki full support untundi.",
+      "Avunu, football adagocha! Football ground undi college lo.",
+      "Ha, basketball court undi! Students ki basketball adagadaniki facilities untayi.",
+      "Volleyball ki kuda facilities untayi! Volleyball court undi.",
+      "Badminton court undi college lo! Students ki badminton adagadaniki support untundi.",
+      "College lo sports competitions regular ga conduct chestharu! Prizes kuda istaru.",
+      "Ha, sports ki prizes untayi! Winners ni encourage chestharu.",
+      "Avunu, college lo sports coach undi! Students ki training istaru.",
+      "Ha, sports ki training istaru! Students ki guidance istaru.",
+      "College lo sports team undi! Students ki participate cheyadaniki opportunities untayi."
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "hostel",
+   "patterns": [
+"Hostel facility",
+"Hostel seva",
+"Hostel location",
+"Hostel address",
+"Hostel facilities",
+"Hostel fee",
+"College hostel provide chesthada?",
+"Hostel unda?",
+"Hostel ekkada undi?",
+"Meeru hostel unda?",
+"Meeru hostel unda?",
+"Hostel",
+"Hostel capacity",
+"Hostel fee enti?",
+"Hostel ki ela pravesham cheyyali?",
+"Hostel address enti?",
+"College nundi hostel entha dooram?",
+"College-Hostel dooram",
+"Hostel ekkada undi?",
+"Hostel entha pedda?",
+"College mariyu hostel madhya dooram",
+"Hostel mariyu college madhya dooram"
+   ],
+   "responses": [
+      "For hostel detail visit https://www.gvpce.ac.in/ "
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "event",
+   "patterns": [
+"college lo jarige events",  
+"events yokka list",  
+"college lo conduct chese events yokka list",  
+"college lo conduct chese events",  
+"college lo em events jarugutayi",  
+"college lo em events untayi",  
+"events?",  
+"functions",  
+"em events untayi",  
+"events gurinchi cheppu",  
+"events gurinchi em cheppali"   ],
+   "responses": [
+      "For event detail visit gvp website"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "document",
+   "patterns": [
+"admission kosam ela raavali",  
+"admission time lo eem documents kavali",  
+"admission ki kavalsina documents",  
+"admission time lo kavalsina documents",  
+"admission kosam kavalsina documents",  
+"admission time lo documents kavali",  
+"admission ki documents kavali",  
+"admission kosam eemi documents raavali",  
+"admission ki eem documents vesukovali",  
+"documents",  
+"naaku admission ki eem documents kavali",  
+"admission ki documents yem kavali",  
+"documents kavali"     ],
+   "responses": [
+      "10th,12th certificates,TC documents avasaram"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "floors",
+   "patterns": [
+"campus yokka size",  
+"building size",  
+"college lo enni floors unnayi",  
+"college lo floors",  
+"college lo floors emanna",  
+"gvp College of Engineering building entha tall ga undi",  
+"floors"   ],
+   "responses": [
+      "GVP College lo 4 floors vuntai",
+       "mottam 4 floors"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "syllabus",
+   "patterns": [
+"IT syllabus",  
+"Information Technology syllabus enti",  
+"syllabus",  
+"timetable",  
+"IT syllabus enti",  
+"syllabus",  
+"next lecture enti"   ],
+   "responses": [
+"Timetable direct ga students ki ivvadam jarugutundi leda syllabus gurinchi telusukovadaniki gayatri website ni visit cheyandi"   ],
+   "context_set": ""
+},
+ {
+   "tag": "library",
+   "patterns": [
+      "Library unnda?",  
+"Library facility",  
+"Library facilities",  
+"Meeku library unnda?",  
+"College ki library facility undha?",  
+"College library",  
+"Books ekkada pondagalanu?",  
+"Book facility",  
+"Library ekkada undhi?",  
+"Library",  
+"Library samacharam",  
+"Library books samacharam",  
+"Library gurinchi cheppandi",  
+"Yentha libraries unnayi?"
+],
+   "responses": [
+"2nd floor lo okka pedda mariyu vishaalamaina library undhi. Timings 8am nunchi 7pm varaku."   
+],
+   "context_set": ""
+},
+ {
+   "tag": "infrastructure",
+   "patterns": [
+"College infrastructure ela undhi?",  
+"Infrastructure",  
+"College infrastructure"   
+],
+   "responses": [
+"Mana college chala baavundi Infrastructure.\n Campus chala clean ga undi. IT Labs kuda baaga unnai, Internet connection speed kuda baga undi.\n Library and 2 grounds unnai sports ki.\n Oka auditorium kuda undi, ikkada cultural events and pre-placement talks conduct chestharu."   ],
+   "context_set": ""
+},
+ {
+   "tag": "canteen",
+   "patterns": [
+"canteen facilities",  
+"canteen facility",  
+"college lo cafetaria unda",  
+"canteen unda",  
+"canteen ekkada undi",  
+"food facilities",  
+"cafetaria ekkada undi",  
+"canteen",  
+"food",  
+"cafetaria"   ],
+   "responses": [
+"mana college lo canteen vundi, chala food items dorukutayi"   ],
+   "context_set": ""
+},
+ {
+   "tag": "placement",
+   "patterns": [
+"college placement enti",  
+"college lo yevvaru companies veltaru",  
+"average package enti",  
+"companies veltaru",  
+"package",  
+"placement gurinchi",  
+"placement",  
+"recruitment",  
+"companies"     ],
+   "responses": [
+      "gvp lo placements baguntai. TCS,infosys,mindtree,capgemini etc comapnies vastai"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "IThod",
+   "patterns": [
+       "IT HOD evaru",
+      "IT HOD",
+      "IT hod",
+      "IT HOD peru enti"
+   ],
+   "responses": [
+      "Dr. R.V.V.Murali Krishna"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "director",
+   "patterns": [
+"Director peru enti?",
+"Director peru yemiti?",
+"Director peru",
+"College director evaru?",
+"Director office ekkada undi?",
+"Director",
+"Director peru"
+   ],
+   "responses": [
+      "Prof. Dr. V.S.N. RAO TATAVARTI"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "sem",
+   "patterns": [
+"Exam dates enti?",
+"Exam schedule enti?",
+"Semester exam eppudu?",
+"Semester exam timetable enti?",
+"Sem",
+"Semester",
+"Exam",
+"Exam eppudu?",
+"Exam timetable enti?",
+"Exam dates enti?",
+"Semester eppudu?"
+   ],
+   "responses": [
+      "Academic Calendar mana gvp website lo vuntundi"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "admission",
+   "patterns": [
+"Admission process enti?",
+"Admission process yela untundi?",
+"Me college lo admission ela teesukovali?",
+"Admission process enti?",
+"Admission",
+"Admission process"
+   ],
+   "responses": [
+"Application kuda college website lo submit cheyochu"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "scholarship",
+   "patterns": [
+"Scholarship",
+"Scholarship available unda?",
+"Engineering scholarship",
+"IT scholarship",
+"CE scholarship",
+"Mechanical scholarship",
+"Civil scholarship",
+"Chemical scholarship",
+"AI/ML kosam scholarship",
+"Available scholarships",
+"Computer engineering scholarship",
+"IT engineering scholarship",
+"Mechanical engineering scholarship",
+"Civil engineering scholarship",
+"Chemical engineering scholarship",
+"Scholarship list",
+"Comps scholarship",
+"IT scholarship",
+"Mechanical scholarship",
+"Civil scholarship",
+"Chemical scholarship",
+"Automobile scholarship",
+"First year scholarship",
+"Second year scholarship",
+"Third year scholarship",
+"Fourth year scholarship"
+   ],
+   "responses": [
+"Chala government scholarships mana college dvara support chesabadutayi"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "facilities",
+   "patterns": [
+"College yemi facilities ivvadi?",
+"College facility",
+"College facilities enti?",
+"Facilities",
+"Facilities ivvadam"
+   ],
+   "responses": [
+"Mana gvp college lo department AC lab, internet connection, smart classroom, auditorium, library, canteen mariyu inkoka prathi facility ivvadam jarugutundi"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "college intake",
+   "patterns": [
+"Students yentha maximum untaaru?",
+"Prathi branch lo seat lu yentha?",
+"Prathi branch lo seat lu yentha undavu?",
+"Maximum seat lu yentha?",
+"Maximum students intake yentha?",
+"College intake enti?",
+"Prathi branch lo emanna students tiskovachu?",
+"Seat allotment",
+"Seat lu"
+   ],
+   "responses": [
+"IT, Computer mariyu EC kosam prathi branch ki 500, kani prathi department ki seat vidhana alagaga undavachu"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "uniform",
+   "patterns": [
+      "college dress code enti",
+      "college dresscode",
+      "uniform vunda",
+      "casuals veskovacha",
+      "college lo uniform vunda",
+      "uniform",
+      "what about uniform",
+      "uniform veskovala"
+   ],
+   "responses": [
+"Ledu, mana university lo dress code ledu. Kani decent dress maintain cheyyadam ki santoshapaduthundi"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "committee",
+   "patterns": [
+"College lo yemaina committee unda?",
+"College lo vibhinnamaina committee",
+"College lo committees unnaya?",
+"Committee vivaralu ivvandi",
+"Committee",
+"College lo emanna committees unnaya?"
+   ],
+   "responses": [
+"College lo vibhinnamaina committees kosam ee number ki samparkisthe: 9959279561"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "random",
+   "patterns": [
+"Nenu ninnu premistunnanu",
+"Nuvu naatho pelli chesukocha?",
+"Nuvu nannu premisthava?"
+   ],
+   "responses": [
+      "Nen oka chatbot, nenu pelli cheskolenu"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "vacation",
+   "patterns": [
+      "holidays",
+      "semester eppudu start avtundi",
+      "semester eppudu end avtundi",
+      "holidays eppudu",
+      "holidays list cheppu",
+      "ee year lo holidays",
+      "holiday list",
+      "vacations",
+      "holidays",
+      "vacation eppudu"
+   ],
+   "responses": [
+"Academic calender mee class-coordinators dwara meeru respective classes join chesaka ivvadam jarugutundi"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "sports",
+   "patterns": [
+      "sports and games",
+      "sports details ivvandi",
+      "sports infrastructure ela vuntundi",
+      "sports facilities ela vuntai",
+      "sports information cheppandi",
+      "Sports activities cheppu",
+      "sports and games information ivvandi"
+   ],
+   "responses": [
+"Mana university students yokka all-round development ni encourage chestundi, kabatti campus lo sports facilities ivvadam jarugutundi."
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "salutaion",
+   "patterns": [
+"Okk",
+"Okie",
+"Chala baagundi",
+"Chesindi baaga",
+"Good job",
+"Sahaya ki dhanyavaadalu",
+"Dhanyavaadalu",
+"Ok la",
+"Dhanyavaadalu",
+"Chala baagundi",
+"K",
+"Ok",
+"Okay"
+   ],
+   "responses": [
+"Nenu happy ga unnanu nenu mee help chesinanduku",
+"Swāgatam, vere emaina nenu sahayam cheyyala?"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "task",
+   "patterns": [
+"Nuvvu em cheyyagalanu?",
+"Nuvvu cheyyagalige vishayalu enti?",
+"Nuvvu cheyyagalige vishayalu",
+"Nuvvu naaku em cheyyagalavu?",
+"Nuvvu naaku ela sahayam cheyyagalavu?",
+"Nenu yenduku vadali?" 
+   ],
+   "responses": [
+"Nenu GVP college gurinchi low-intermediate questions ki samadhanam ichche vidhanga undanu",
+"Meeru college gurinchi naaku questions adigavachchu, nenu vatiki samadhanam ivvadani ki try chesthanu"
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "ragging",
+   "patterns": [
+"Ragging",
+"College lo ragging prakriya unda?",
+"College lo evarina antiragging facility unda?",
+"Ragging cases unda?",
+"Ikka ragging jarugutunda?",
+"Ragging ki viruddham",
+"Antiragging facility",
+"Juniors ki ragging",
+"Ragging itihasam",
+"Ragging ghatanaalu"
+   ],
+   "responses": [
+"Manam garvapadutunnam cheppadaniki, mana college ragging lekunda unna paristhithi ni andham chesindi, mariyu ragging ki viruddham strict rules unnayi."
+   ],
+   "context_set": ""
+},
+ {
+   "tag": "hod",
+   "patterns": [
+      "hod",
+      "hod peru",
+      "hod evaru"
+   ],
+   "responses": [
+"HODs prathi branch ki marutaru, dayachesi koncham spastam ga cheppandi, udaharanam: (HOD IT)"
+   ],
+   "context_set": ""
+},
+  {
+   "tag": "name",
+   "patterns": [
+"University peru",
+"Mee college peru",
+"College peru"
+   ],
+   "responses": [
+"Namaste! Idi GVP college. State lo oka manchi college ;)"
+   ],
+   "context_set": ""
+}
+]
+}
